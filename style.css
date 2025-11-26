@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    transition: 0.3s;
+}
+
+.dark-mode {
+    background: #111;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navlinks {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navlinks a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+.hero {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #7b2ff7, #f107a3);
+    color: white;
+    text-align: center;
+}
+
+.btn {
+    padding: 10px 20px;
+    background: #7b2ff7;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.about, .services, .contact {
+    padding: 40px 50px;
+    text-align: center;
+}
+
+.counters {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px;
+    background: #f0f0f0;
+}
+
+.counter-box h3 {
+    font-size: 40px;
+    color: #7b2ff7;
+}
+
+.service-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.box {
+    padding: 20px;
+    background: #7b2ff7;
+    color: white;
+    border-radius: 8px;
+    width: 120px;
+    text-align: center;
+}
